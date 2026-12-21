@@ -38,15 +38,21 @@ AgriBot2.0/
 
 ## Setup & Usage (Raspberry Pi)
 
-1. Install dependencies:
+1. Clone with [Git LFS](https://git-lfs.com) so the trained model is downloaded (about 140 MB):
+   ```bash
+   git lfs install
+   git clone https://github.com/akashscherian/AgriBot2.0.git
+   cd AgriBot2.0
+   ```
+2. Install dependencies:
    ```bash
    pip install flask tensorflow opencv-python pillow numpy RPi.GPIO
    ```
-2. Run the Flask server from `RaspberryPi/`:
+3. Run the Flask server from `RaspberryPi/`:
    ```bash
    cd RaspberryPi
    python app.py
    ```
-3. Open the dashboards in your browser:
+4. Open the dashboards in your browser:
    - **Robot Control & Irrigation:** `http://<RPi_IP>:8080`
    - **Leaf Disease Detector:** `http://<RPi_IP>:8088`
