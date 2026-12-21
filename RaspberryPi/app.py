@@ -36,6 +36,7 @@ script_dir = os.path.dirname(os.path.abspath(__file__))
 templates_path = os.path.join(script_dir, 'templates')
 static_path = os.path.join(script_dir, 'static')
 test_folder_path = os.path.join(script_dir, 'Test')
+os.makedirs(test_folder_path, exist_ok=True)  # captured photos are saved here
 
 from flask import Flask, redirect, url_for, request,render_template,Response, jsonify
 # Create two Flask instances
@@ -189,7 +190,8 @@ from keras.models import load_model
 from werkzeug.utils import secure_filename
 from tensorflow.keras.preprocessing.image import load_img, img_to_array
 
-model_path = os.path.join(script_dir, 'model.h5')
+# The trained model sits in the repository root, one level above this file
+model_path = os.path.join(script_dir, '..', 'model.h5')
 model = load_model(model_path)
 
 # model = load_model('model.h5')
