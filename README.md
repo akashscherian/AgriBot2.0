@@ -1,6 +1,6 @@
 # AgriBot 2.0 — Autonomous Plant Health & Irrigation Robot
 
-> **IEEE Xplore Co-Author** · Bachelor's Engineering Team Project (ML Model & Web Dashboard)
+> Co-authored paper on **[IEEE Xplore](https://ieeexplore.ieee.org/document/10896026/)** · Bachelor's Engineering Team Project (ML Model & Web Dashboard)
 
 AgriBot 2.0 is a Raspberry Pi–powered autonomous agricultural robot that combines computer vision and IoT sensing to monitor plant health, classify leaf diseases in real time, and automate irrigation through a dual-server Flask web interface.
 
