@@ -15,7 +15,7 @@ This was a bachelor's team project. I worked on the ML model and the web dashboa
 
 `Model_Training.py` trains the leaf model:
 
-- Custom CNN trained with Keras `ImageDataGenerator` augmentation (zoom, flip, shear), achieving **87% validation accuracy** and exported to `model.h5`.
+- Custom CNN trained with Keras `ImageDataGenerator` augmentation (zoom, flip, shear) and exported to `model.h5`.
 
 ## Run it
 
